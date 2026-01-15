@@ -79,7 +79,8 @@ def download_from_file(txt_file):
             bandcamp_dl_path,
             url,
             "--base-dir", str(output_folder),
-            "--template", template
+            "--template", template,
+            "--embed-art"  # Embed album art into each MP3 file
         ]
 
         try:
