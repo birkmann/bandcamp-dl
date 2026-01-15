@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)",
+      "Bash(while read f)",
+      "Bash(do echo \"File: $f\")",
+      "Bash(/var/data/python/bin/mutagen-inspect:*)",
+      "Bash(done)",
+      "Bash(ls:*)"
+    ]
+  }
+}
