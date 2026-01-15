@@ -49,3 +49,6 @@ bandcamp_dl/asyncdownloader.py
 venv/
 
 *.patch
+
+txt
+download
